@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat UI (No Images)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        
+        <div class="chat-header">
+            <div class="header-left">
+                <i class="fa-solid fa-arrow-left back-icon"></i>
+                
+                <div class="profile-circle">M</div>
+                
+                <div class="user-info">
+                    <h3>Madhu</h3>
+                    <p>Online</p>
+                </div>
+            </div>
+            
+            <div class="header-icons">
+                <i class="fa-solid fa-video"></i>
+                <i class="fa-solid fa-phone"></i>
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+        </div>
+
+        <div class="chat-box">
+            
+            <div class="message-row incoming">
+                <div class="mini-avatar">M</div>
+                <div class="bubble">
+                    <p>Hey! Did you get the report?</p>
+                    <span class="time">10:00 AM</span>
+                </div>
+            </div>
+            
+            <div class="message-row outgoing">
+                <div class="bubble">
+                    <p>Yes, I'm reviewing it right now.</p>
+                    <span class="time">10:02 AM</span>
+                </div>
+            </div>
+
+            <div class="message-row incoming">
+                <div class="mini-avatar">M</div>
+                <div class="bubble">
+                    <p>Great. Let me know if you need changes.</p>
+                    <span class="time">10:03 AM</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="chat-input">
+            <i class="fa-regular fa-face-smile"></i>
+            <i class="fa-solid fa-paperclip"></i>
+            <input type="text" placeholder="Type a message...">
+            <button class="send-btn">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </div>
+
+    </div>
+
+</body>
+</html>
